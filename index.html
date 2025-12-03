@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Time-Table</title>
+    <style>
+        *{
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body {
+            width: 100%;
+            background-color: rgb(184, 198, 224);
+        }
+        h1 {
+            text-align: center;
+            padding-top: 30px;
+        }
+        .time{
+            font-weight: bold;
+        }
+        .table {
+            font-size: 20px;
+            font-family:Arial, Helvetica, sans-serif;
+            width: 70%;
+            height: 400px;
+            border-collapse: collapse;
+            margin: 30px auto;   
+            text-align: center;
+        }
+        th, td{
+          border: 1px solid black;
+          padding: 8px;
+          text-align: center;
+        }
+        thead th{
+          background-color: rgb(244, 198, 198);
+        }
+        .item1{
+            background-color: antiquewhite;
+        }
+        .item2{
+            background-color: beige;
+        }
+    </style>
+
+</head>
+<body>
+    <h1>Student Schedule</h1>
+
+    <table class="table">
+        
+        <thead>
+            <tr>
+                <th colspan="7">TIME - TABLE</th>
+            </tr>
+            
+            <tr>
+                <th>TIMING</th>
+                <th>1st period</th>
+                <th>2st period</th>
+                <th>3st period</th>
+                <th>Break</th>
+                <th>4st period</th>
+                <th>5th Period</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr class="item1">
+                <td class="time">Monday</td>
+                <td>Maths</td>
+                <td>English</td>
+                <td>Python</td>                
+                <td rowspan="5"></td>
+                <td>HTML</td>
+                <td>GFG</td>
+            </tr>
+
+            <tr class="item2">
+                <td class="time">Tuesday</td>
+                <td>HTML</td>
+                <td>Maths</td>
+                <td>JS</td>
+                <td>GFG</td>
+                <td>Word Power</td>  
+            </tr>
+
+            <tr class="item1">
+                <td class="time">Wednesday</td>
+                <td>Python</td>
+                <td>English</td>
+                <td>Maths</td>               
+                <td>JS</td>
+                <td>GFG</td>    
+            </tr>
+
+            <tr class="item2">
+                <td class="time">Thrusday</td>
+                <td>JS</td>
+                <td>Maths</td>
+                <td>HTML</td>                
+                <td>GFG</td>
+                <td>Novel Reading</td>
+            </tr>
+
+            <tr class="item1">
+                <td class="time">Friday</td>
+                <td>Maths</td>
+                <td>Python</td>
+                <td>Python</td>              
+                <td>GFG</td>
+                <td>Typing Practice</td>   
+            </tr>
+        </tbody>
+
+    </table>
+
+</body>
+</html>
